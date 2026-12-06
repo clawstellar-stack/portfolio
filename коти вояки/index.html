@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Коти-вояки — Головний портал всесвіту</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav>
+    <ul class="menu">
+      <li><a href="#top">Головна</a></li>
+      <li><a href="#clans">П'ять кланів</a></li>
+      <li><a href="#others">Інші угруповання</a></li>
+      <li><a href="#code">Вояцький правильник</a></li>
+      <li><a href="#heroes">Герої та лиходії</a></li>
+    </ul>
+  </nav>
+
+  <header id="top">
+     <video autoplay muted loop playsinline class="hero-video">
+      <source src="./video/7188252_Tree_Trunk_Tree_1280x720.mp4" type="video/mp4">
+    </video>
+    <div class="hero-box">
+      <h1>Коти-вояки</h1>
+      <p class="tagline">Дикий світ лісових кланів, давніх пророцтв, честі та боротьби за виживання</p>
+      <a href="#clans" class="btn">Дослідити всесвіт</a>
+    </div>
+  </header>
+  <section id="mascot">
+    <h2>Хранитель архіву: Сумрак</h2>
+    <div class="mascot-container">
+      <div class="mascot-visuals">
+        <img src="./images/ff1bdc6e-daa2-4bcd-b064-03ef744e75cb.png" alt="Сумрак" class="mascot-main-img">
+      </div>
+
+      <div class="mascot-info">
+        <p class="mascot-intro">
+          <strong>Сумрак</strong> — таємничий воїн-охоронець цього порталу. Він знає кожну стежку біля озера, пам'ятає
+          всі давні легенди та стежить, щоб гості поважали Вояцький правильник.
+        </p>
+
+        <div class="chat-box">
+          <div id="chat-messages" class="chat-messages">
+            <div class="msg bot-msg"><strong>Сумрак:</strong> «Ласкаво просимо на територію кланів. Про що хочеш
+              запитати, мандрівнику?»</div>
+          </div>
+          <div class="chat-input-area">
+            <input type="text" id="user-input" placeholder="Запитай Сумрака про клани чи легенди..."
+              onkeypress="if(event.key==='Enter') sendMessage()">
+            <button type="button" onclick="sendMessage()">Запитати</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="clans">
+    <h2>П'ять лісових кланів</h2>
+    <p class="section-intro">
+      Протягом поколінь дикі коти жили пліч-о-пліч, поділивши територію та дотримуючись законів своїх предків. Кожен
+      клан має власний характер, навички полювання та унікальні традиції.
+    </p>
+    <div class="cards">
+      <div class="card thunder">
+        <h3>Громовий клан</h3>
+        <span class="tag">Ліс та густі хащі</span>
+        <p>Відважні, шляхетні та вірні Вояцькому правильнику коти. Вони неперевершені мисливці у лісових хащах і завжди
+          готові прийти на допомогу іншим, навіть якщо це порушує кордони.</p>
+      </div>
+
+      <div class="card shadow">
+        <h3>Тіньовий клан</h3>
+        <span class="tag">Болота та соснові бори</span>
+        <p>Хитрі, горді та потайні вояки, які найкраще бачать у темряві й безшумно пересуваються болотами. Їх часто
+          вважають жорстокими, проте вони понад усе цінують силу та незалежність.</p>
+      </div>
+
+      <div class="card river">
+        <h3>Річковий клан</h3>
+        <span class="tag">Річки, озера та очерет</span>
+        <p>Гладкі, сильні та вправні плавці, які не бояться води і харчуються переважно рибою. Вони славляться своєю
+          любов'ю до краси, спокоєм та вмінням прикрашати свої кубла мушлями й камінцями.</p>
+      </div>
+
+      <div class="card wind">
+        <h3>Вітряний клан</h3>
+        <span class="tag">Відкриті пустища та пагорби</span>
+        <p>Найшвидші та найвитриваліші бігуни серед усіх кланів. Вони сплять просто неба, відчуваючи кожен подих вітру,
+          і почуваються найближчими до Зоряного племені.</p>
+      </div>
+
+      <div class="card sky">
+        <h3>Небесний клан</h3>
+        <span class="tag">Ущелина та високі дерева</span>
+        <p>Загублений п'ятий клан, колись вигнаний із лісу. Їхні вояки мають сильні задні лапи, вміють високо стрибати
+          по гілках дерев і сповідують власні особливі звичаї.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="others">
+    <h2>Поза межами кланів: духи та інші спільноти</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Зоряне плем'я</h3>
+        <p>Духи померлих вояків, які живуть у Срібносмузі серед зірок. Вони наглядають за живими, дарують провідникам
+          дев'ять життів і надсилають пророцтва цілителям.</p>
+      </div>
+
+      <div class="card">
+        <h3>Сумрачний ліс (Місце Без Зірок)</h3>
+        <p>Похмуре місце вічного туману й холоду, куди потрапляють духи зрадників та вбивць, які за життя знехтували
+          Вояцьким правильником.</p>
+      </div>
+
+      <div class="card blood">
+        <h3>Кривавий клан</h3>
+        <p>Безжальне угруповання міських котів під проводом Бича. Вони не вірять у Зоряне плем'я, не мають цілителів і
+          посилюють свої кігті собачими іклами, збираючи їх у нашийники як трофеї.</p>
+      </div>
+
+      <div class="card">
+        <h3>Клан Падаючої Води</h3>
+        <p>Давня спільнота гірських котів, які живуть у печері за водоспадом. Вони мають власних предків — Плем'я
+          Вічного Полювання — та особливий поділ на мисливців і вартових.</p>
+      </div>
+
+      <div class="card">
+        <h3>Зграя «Сім'я» та волоцюги</h3>
+        <p>Об'єднання бездомних котів, які відкидають закони лісу. Найвідомішою та найнебезпечнішою з них стала жорстока
+          «Сім'я» під проводом Темнохвоста.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="code">
+    <h2>Головні заповіді Вояцького правильника</h2>
+    <p class="section-intro">
+      Вояцький правильник — це священний кодекс честі, створений предками, щоб уберегти клани від самознищення.
+    </p>
+    <ul class="code-list">
+      <li><strong>1. Захищай свій клан ціною життя:</strong> Ти можеш дружити з котами інших кланів, але вірність завжди
+        належить твоєму дому.</li>
+      <li><strong>2. Не полюй на чужій території:</strong> Порушення кордонів — найчастіша причина кривавих воєн між
+        сусідами.</li>
+      <li><strong>3. Старійшини та кошенята їдять першими:</strong> Вояки й новаки не торкаються здобичі, доки не
+        наїдяться ті, хто потребує турботи.</li>
+      <li><strong>4. Здобич вбивають лише заради їжі:</strong> Дякуй Зоряному племені за кожне відібране життя.</li>
+      <li><strong>5. Вояк не повинен вбивати іншого кота:</strong> Справжня перемога полягає у силі та честі, а не в
+        безжальності.</li>
+      <li><strong>6. Слово провідника — закон:</strong> Усі вояки повинні беззаперечно підкорятися своєму провіднику,
+        але сам провідник відповідає за кожне життя в клані.</li>
+    </ul>
+  </section>
+
+  <section id="heroes">
+    <h2>Досьє персонажів та архів кланів</h2>
+    <p class="section-intro">
+      Обери сторінку, щоб дізнатися детальну історію відомих героїв, лиходіїв та хранителів лісових таємниць:
+    </p>
+    <div class="links-grid">
+      <a href="./drive-download-20261121T121628Z-1-001/index.html" class="hero-link">
+        <h3>Тигрозір</h3>
+        <p>Найвідоміший зрадник і тиран лісу</p>
+      </a>
+
+      <a href="./Прудколап/index.html" class="hero-link">
+        <h3>Прудколап</h3>
+        <p>Історія відважного учня </p>
+      </a>
+
+      <a href="./Сойкопер/index.html" class="hero-link">
+        <h3>Сойкопер</h3>
+        <p>Сліпий цілитель, мандрівник снами та травник</p>
+      </a>
+
+      <a href="./Дубосерд/index.html" class="hero-link">
+        <h3>Дубосерд</h3>
+        <p>Шляхетний воєвода Річкового клану</p>
+      </a>
+
+      <a href="./Темнохвіст/index.html" class="hero-link">
+        <h3>Темнохвіст</h3>
+        <p>Ватажок зграї «Сім'я» та руйнівник кланів</p>
+      </a>
+
+      <a href="./Селектори/index.html" class="hero-link">
+        <h3>Північ</h3>
+        <p>Мудра борсучиха з узбережжя</p>
+      </a>
+
+      <a href="./дзшка/index.html" class="hero-link">
+        <h3>Таблиця героїв</h3>
+        <p>Повний список персонажів, ролей та аватарів</p>
+      </a>
+        <a href="./Дичь/index.html" class="hero-link">
+        <h3>Дичь</h3>
+        <p>Їжа усіх кланів та інших</p>
+      </a>
+       <a href="./псих/index.html" class="hero-link">
+        <h3>Сол</h3>
+        <p>Хитрий маніпулятор та знищувач кланів</p>
+      </a>
+       <a href="./Вивіркострибка/index.html" class="hero-link">
+        <h3>Вивіркострибка</h3>
+        <p>Пара Ожинокігтя та відважна кішка</p>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Енциклопедія всесвіту «Коти-вояки» • 2026</p>
+  </footer>
+  <script>
+    const url = "https://sumrak-bot.medvesorst.workers.dev/";
+
+    async function sendMessage() {
+      const inp = document.getElementById("user-input");
+      const box = document.getElementById("chat-messages");
+      const txt = inp.value.trim();
+      if (!txt) return;
+
+      box.innerHTML += `<div class="msg user-msg">${txt}</div>`;
+      inp.value = "";
+      box.scrollTop = box.scrollHeight;
+
+      const id = "m" + Date.now();
+      box.innerHTML += `<div id="${id}" class="msg bot-msg"><em>Сумрак думає...</em></div>`;
+      box.scrollTop = box.scrollHeight;
+
+      try {
+        const res = await fetch(url, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message: txt })
+        });
+        const data = await res.json();
+        document.getElementById(id).innerHTML = `<strong>Сумрак:</strong> ${data.reply}`;
+      } catch (e) {
+        document.getElementById(id).innerHTML = `<strong>Сумрак:</strong> «Тиша в лісі...»`;
+      }
+      box.scrollTop = box.scrollHeight;
+    }
+  </script>
+
+</body>
+
+</html>
